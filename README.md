@@ -12,6 +12,6 @@ This repo contains a simple Python greeting script.
 python greet.py
 ```
 
-## Contrubuting
+## Contributing
 
 Feel free to open issues or pull requests!
